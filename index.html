@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>B.C. Sai Yashith | CS & AI/ML Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            mono: ['Fira Code', 'monospace'],
+          }
+        }
+      }
+    }
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-200 antialiased">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-50 backdrop-blur-md bg-white/80 dark:bg-slate-950/80 border-b border-slate-200 dark:border-slate-800">
+    <div class="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between">
+      <a href="#" class="font-mono font-bold text-lg tracking-tight text-indigo-600 dark:text-indigo-400">
+        &lt;SaiYashith /&gt;
+      </a>
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600 dark:text-slate-300">
+        <a href="#about" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition">About</a>
+        <a href="#skills" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition">Skills</a>
+        <a href="#projects" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition">Projects</a>
+        <a href="#experience" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition">Achievements</a>
+        <a href="#contact" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition">Contact</a>
+      </nav>
+      <button id="theme-toggle" aria-label="Toggle Dark Mode" class="p-2 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:bg-slate-200 dark:hover:bg-slate-700 transition">
+        <svg id="sun-icon" class="w-5 h-5 hidden dark:block" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path></svg>
+        <svg id="moon-icon" class="w-5 h-5 block dark:hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path></svg>
+      </button>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-6">
+
+    <!-- Hero Section -->
+    <section id="about" class="py-20 md:py-28 flex flex-col items-start">
+      <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-mono font-medium bg-indigo-50 text-indigo-700 dark:bg-indigo-950/60 dark:text-indigo-300 border border-indigo-200 dark:border-indigo-800 mb-6">
+        <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+        Open to Software & AI/ML Internships
+      </span>
+      <h1 class="text-4xl md:text-6xl font-bold tracking-tight mb-4">
+        Hi, I'm <span class="text-indigo-600 dark:text-indigo-400">B.C. Sai Yashith</span>
+      </h1>
+      <p class="text-lg md:text-xl text-slate-600 dark:text-slate-300 max-w-2xl leading-relaxed mb-8">
+        Second-year B.Tech Computer Science & Engineering student specializing in <strong>Artificial Intelligence & Machine Learning</strong> at <strong>RV University, Bengaluru</strong>. I build full-stack web applications, AI-powered tools, and IoT prototypes.
+      </p>
+      <div class="flex flex-wrap items-center gap-4">
+        <a href="#projects" class="px-6 py-3 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white font-medium text-sm transition shadow-sm">
+          View Projects
+        </a>
+        <a href="https://github.com/Yashith-26" target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-lg border border-slate-300 dark:border-slate-700 hover:border-indigo-500 dark:hover:border-indigo-400 font-medium text-sm transition flex items-center gap-2">
+          <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"></path></svg>
+          GitHub
+        </a>
+        <a href="https://linkedin.com/in/sai-yashith-85b056398" target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-lg border border-slate-300 dark:border-slate-700 hover:border-indigo-500 dark:hover:border-indigo-400 font-medium text-sm transition flex items-center gap-2">
+          <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+          LinkedIn
+        </a>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-16 border-t border-slate-200 dark:border-slate-800">
+      <h2 class="text-2xl font-bold mb-8">Technical Skills</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="p-5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+          <h3 class="font-mono text-xs uppercase tracking-wider text-indigo-600 dark:text-indigo-400 font-semibold mb-3">Languages</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-slate-100 dark:bg-slate-800">Python</span>
+            <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-slate-100 dark:bg-slate-800">C</span>
+            <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-slate-100 dark:bg-slate-800">JavaScript</span>
+            <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-slate-100 dark:bg-slate-800">SQL</span>
+          </div>
+        </div>
+        <div class="p-5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+          <h3 class="font-mono text-xs uppercase tracking-wider text-indigo-600 dark:text-indigo-400 font-semibold mb-3">Web Development</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-slate-100 dark:bg-slate-800">HTML5</span>
+            <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-slate-100 dark:bg-slate-800">CSS3</span>
+            <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-slate-100 dark:bg-slate-800">Node.js</span>
+            <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-slate-100 dark:bg-slate-800">Express.js</span>
+          </div>
+        </div>
+        <div class="p-5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+          <h3 class="font-mono text-xs uppercase tracking-wider text-indigo-600 dark:text-indigo-400 font-semibold mb-3">Databases & Tools</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-slate-100 dark:bg-slate-800">MySQL</span>
+            <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-slate-100 dark:bg-slate-800">SQLite</span>
+            <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-slate-100 dark:bg-slate-800">Streamlit</span>
+            <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-slate-100 dark:bg-slate-800">VS Code</span>
+          </div>
+        </div>
+        <div class="p-5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+          <h3 class="font-mono text-xs uppercase tracking-wider text-indigo-600 dark:text-indigo-400 font-semibold mb-3">AI / ML & Hardware</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-slate-100 dark:bg-slate-800">ML Fundamentals</span>
+            <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-slate-100 dark:bg-slate-800">AI Agents</span>
+            <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-slate-100 dark:bg-slate-800">IoT Prototyping</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-16 border-t border-slate-200 dark:border-slate-800">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-8">
+        <h2 class="text-2xl font-bold">Featured Projects</h2>
+        <div class="flex flex-wrap gap-2" id="project-filters">
+          <button data-filter="all" class="filter-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-indigo-600 text-white transition">All</button>
+          <button data-filter="web" class="filter-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-300 dark:hover:bg-slate-700 transition">Full-Stack Web</button>
+          <button data-filter="ai" class="filter-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-300 dark:hover:bg-slate-700 transition">AI / Python</button>
+          <button data-filter="iot" class="filter-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-300 dark:hover:bg-slate-700 transition">IoT</button>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6" id="projects-grid">
+        <!-- Project 1: ARORA -->
+        <article data-category="web" class="project-card flex flex-col justify-between p-6 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-indigo-500/50 transition">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="text-xs font-mono text-indigo-600 dark:text-indigo-400">Full-Stack Web</span>
+              <a href="https://github.com/Yashith-26" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-indigo-600 dark:hover:text-indigo-400" title="View on GitHub">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+              </a>
+            </div>
+            <h3 class="text-lg font-bold mb-2">ARORA — E-Commerce Web App</h3>
+            <p class="text-sm text-slate-600 dark:text-slate-400 mb-4 leading-relaxed">
+              Full-stack e-commerce platform featuring user authentication, dynamic product catalogs, shopping cart management, and end-to-end order processing backed by a relational database.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-1.5 pt-4 border-t border-slate-100 dark:border-slate-800">
+            <span class="px-2 py-0.5 text-[11px] font-mono rounded bg-slate-100 dark:bg-slate-800">Node.js</span>
+            <span class="px-2 py-0.5 text-[11px] font-mono rounded bg-slate-100 dark:bg-slate-800">Express.js</span>
+            <span class="px-2 py-0.5 text-[11px] font-mono rounded bg-slate-100 dark:bg-slate-800">MySQL</span>
+            <span class="px-2 py-0.5 text-[11px] font-mono rounded bg-slate-100 dark:bg-slate-800">JavaScript</span>
+          </div>
+        </article>
+
+        <!-- Project 2: LearnMate AI -->
+        <article data-category="ai" class="project-card flex flex-col justify-between p-6 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-indigo-500/50 transition">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="text-xs font-mono text-indigo-600 dark:text-indigo-400">AI & Optimization</span>
+              <a href="https://github.com/Yashith-26" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-indigo-600 dark:hover:text-indigo-400" title="View on GitHub">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+              </a>
+            </div>
+            <h3 class="text-lg font-bold mb-2">LearnMate AI — Study Planner</h3>
+            <p class="text-sm text-slate-600 dark:text-slate-400 mb-4 leading-relaxed">
+              Personalized study-planning and doubt-solving application combining rule-based schedule optimization with AI-powered academic assistance and lightweight local persistence.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-1.5 pt-4 border-t border-slate-100 dark:border-slate-800">
+            <span class="px-2 py-0.5 text-[11px] font-mono rounded bg-slate-100 dark:bg-slate-800">Python</span>
+            <span class="px-2 py-0.5 text-[11px] font-mono rounded bg-slate-100 dark:bg-slate-800">Streamlit</span>
+            <span class="px-2 py-0.5 text-[11px] font-mono rounded bg-slate-100 dark:bg-slate-800">SQLite</span>
+            <span class="px-2 py-0.5 text-[11px] font-mono rounded bg-slate-100 dark:bg-slate-800">AI/LLM</span>
+          </div>
+        </article>
+
+        <!-- Project 3: AquaGuard -->
+        <article data-category="iot" class="project-card flex flex-col justify-between p-6 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-indigo-500/50 transition">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="text-xs font-mono text-indigo-600 dark:text-indigo-400">IoT Hardware Prototype</span>
+              <a href="https://github.com/Yashith-26" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-indigo-600 dark:hover:text-indigo-400" title="View on GitHub">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+              </a>
+            </div>
+            <h3 class="text-lg font-bold mb-2">AquaGuard — Water Monitoring</h3>
+            <p class="text-sm text-slate-600 dark:text-slate-400 mb-4 leading-relaxed">
+              IoT-enabled water quality monitoring and filtration prototype integrating microcontroller telemetry and real-time sensor diagnostics for automated water safety tracking.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-1.5 pt-4 border-t border-slate-100 dark:border-slate-800">
+            <span class="px-2 py-0.5 text-[11px] font-mono rounded bg-slate-100 dark:bg-slate-800">IoT</span>
+            <span class="px-2 py-0.5 text-[11px] font-mono rounded bg-slate-100 dark:bg-slate-800">Microcontrollers</span>
+            <span class="px-2 py-0.5 text-[11px] font-mono rounded bg-slate-100 dark:bg-slate-800">Sensors</span>
+            <span class="px-2 py-0.5 text-[11px] font-mono rounded bg-slate-100 dark:bg-slate-800">C / Embedded</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Achievements, Leadership & Certifications -->
+    <section id="experience" class="py-16 border-t border-slate-200 dark:border-slate-800 grid grid-cols-1 md:grid-cols-2 gap-12">
+      <div>
+        <h2 class="text-2xl font-bold mb-6">Leadership & Hackathons</h2>
+        <div class="space-y-6 border-l-2 border-indigo-200 dark:border-indigo-900 pl-5">
+          <div>
+            <span class="text-xs font-mono text-indigo-600 dark:text-indigo-400">Campus Leadership</span>
+            <h3 class="font-bold text-base">GDG on Campus, RV University</h3>
+            <p class="text-sm text-slate-600 dark:text-slate-400 mt-1">
+              Project & Outreach Team Member — Contributing to technical initiatives, collaborative student builds, and corporate sponsorship outreach for campus hackathons.
+            </p>
+          </div>
+          <div>
+            <span class="text-xs font-mono text-indigo-600 dark:text-indigo-400">September 2026</span>
+            <h3 class="font-bold text-base">2nd Washington Hackathon 2026</h3>
+            <p class="text-sm text-slate-600 dark:text-slate-400 mt-1">
+              Presented <strong>"Hydro-Sentinel AI"</strong> as part of Team Nexus India (organized by Washington University of Science and Technology, USA).
+            </p>
+          </div>
+          <div>
+            <span class="text-xs font-mono text-indigo-600 dark:text-indigo-400">Hackathon Finalist</span>
+            <h3 class="font-bold text-base">Flood Response Rapid Prototype</h3>
+            <p class="text-sm text-slate-600 dark:text-slate-400 mt-1">
+              Built end-to-end frontend and backend components for a real-time flood management and alert prototype under hackathon constraints.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <h2 class="text-2xl font-bold mb-6">Education & Certifications</h2>
+        <div class="p-5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 mb-6">
+          <span class="text-xs font-mono text-indigo-600 dark:text-indigo-400">2025 — 2029 (Expected)</span>
+          <h3 class="font-bold text-base mt-1">B.Tech in Computer Science & Engineering (AI & ML)</h3>
+          <p class="text-sm text-slate-600 dark:text-slate-400">RV University, Bengaluru</p>
+        </div>
+
+        <h3 class="text-sm font-mono uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-3">Verified Certifications</h3>
+        <ul class="space-y-3 text-sm">
+          <li class="p-3.5 rounded-lg bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex justify-between items-center">
+            <span>5-Day AI Agents Intensive Course — <strong>Google & Kaggle</strong></span>
+            <span class="text-xs font-mono text-slate-500">Dec 2025</span>
+          </li>
+          <li class="p-3.5 rounded-lg bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex justify-between items-center">
+            <span>Introducing AI Fundamentals — <strong>SAP Learning</strong></span>
+            <span class="text-xs font-mono text-slate-500">Aug 2026</span>
+          </li>
+          <li class="p-3.5 rounded-lg bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex justify-between items-center">
+            <span>Computer Networking Basics — <strong>IBM SkillsBuild</strong></span>
+            <span class="text-xs font-mono text-slate-500">Aug 2026</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 border-t border-slate-200 dark:border-slate-800 text-center">
+      <h2 class="text-2xl font-bold mb-3">Let's Connect</h2>
+      <p class="text-slate-600 dark:text-slate-400 max-w-lg mx-auto mb-6 text-sm">
+        Looking for a motivated Software Development or AI/ML intern? Reach out directly via email or LinkedIn.
+      </p>
+      <div class="flex flex-wrap justify-center gap-3">
+        <a href="mailto:bcsyashith123@gmail.com" class="px-5 py-2.5 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-medium transition">
+          bcsyashith123@gmail.com
+        </a>
+        <button id="copy-email" data-email="bcsyashith123@gmail.com" class="px-4 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 hover:border-indigo-500 text-sm font-medium transition">
+          Copy Email
+        </button>
+      </div>
+      <p id="copy-feedback" class="text-xs text-emerald-600 dark:text-emerald-400 mt-3 h-4"></p>
+    </section>
+
+  </main>
+
+  <footer class="border-t border-slate-200 dark:border-slate-800 py-8 text-center text-xs text-slate-500">
+    <p>© 2026 B.C. Sai Yashith • Bengaluru, Karnataka, India</p>
+  </footer>
+
+  <script>
+    // Dark Mode Toggle
+    const themeToggle = document.getElementById('theme-toggle');
+    const htmlEl = document.documentElement;
+    if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+      htmlEl.classList.add('dark');
+    }
+    themeToggle.addEventListener('click', () => {
+      htmlEl.classList.toggle('dark');
+      localStorage.theme = htmlEl.classList.contains('dark') ? 'dark' : 'light';
+    });
+
+    // Project Category Filtering
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const projectCards = document.querySelectorAll('.project-card');
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const filter = btn.getAttribute('data-filter');
+        filterBtns.forEach(b => {
+          b.classList.remove('bg-indigo-600', 'text-white');
+          b.classList.add('bg-slate-200', 'dark:bg-slate-800', 'text-slate-700', 'dark:text-slate-300');
+        });
+        btn.classList.add('bg-indigo-600', 'text-white');
+        btn.classList.remove('bg-slate-200', 'dark:bg-slate-800', 'text-slate-700', 'dark:text-slate-300');
+
+        projectCards.forEach(card => {
+          if (filter === 'all' || card.getAttribute('data-category') === filter) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    // One-Click Copy Email
+    const copyBtn = document.getElementById('copy-email');
+    const feedback = document.getElementById('copy-feedback');
+    copyBtn.addEventListener('click', () => {
+      navigator.clipboard.writeText(copyBtn.getAttribute('data-email'));
+      feedback.textContent = 'Email copied to clipboard!';
+      setTimeout(() => feedback.textContent = '', 2500);
+    });
+  </script>
+</body>
+</html>
